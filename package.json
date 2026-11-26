@@ -1,31 +1,30 @@
 {
-  "name": "server_finanz",
+  "name": "finanz-ai-backend",
   "version": "1.0.0",
-  "main": "server.js",
+  "description": "Back-end do Finanz AI: assistente financeiro no WhatsApp que entende mensagens informais com IA e registra gastos, receitas e relatórios no MongoDB.",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "keywords": [],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "finanças",
+    "whatsapp",
+    "openai",
+    "express",
+    "mongodb"
+  ],
   "author": "Glebson Sousa",
   "license": "ISC",
-  "description": "",
   "dependencies": {
-    "archiver": "^7.0.1",
     "axios": "^1.11.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.1",
-    "dropbox": "^10.34.0",
     "express": "^5.1.0",
-    "google-auth-library": "^10.2.0",
-    "googleapis": "^154.0.0",
-    "mime-types": "^3.0.1",
     "mongoose": "^8.17.0",
-    "openai": "^5.8.3",
-    "prompt-sync": "^4.2.0",
-    "qrcode-terminal": "^0.12.0",
-    "qs": "^6.14.0",
-    "unzipper": "^0.12.3",
-    "whatsapp-web.js": "^1.31.0"
+    "openai": "^5.8.3"
   }
 }

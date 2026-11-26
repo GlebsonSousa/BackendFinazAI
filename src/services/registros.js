@@ -1,18 +1,5 @@
 const mongoose = require('mongoose');
-const Registro = require('../models/registro');
-
-// Conexão com o MongoDB (a string de conexão vem do .env, nunca do código)
-async function conectarDB() {
-  if (mongoose.connection.readyState === 1) return; // já conectado
-
-  const uri = process.env.MONGODB_URI;
-  if (!uri) {
-    throw new Error('Variável MONGODB_URI não definida. Copie o .env.example para .env e preencha.');
-  }
-
-  await mongoose.connect(uri, { serverSelectionTimeoutMS: 5000 });
-  console.log('✅ Conectado ao DB!');
-}
+const Registro = require('../models/Registro');
 
 // Adicionar gasto
 async function adicionarGasto(usuarioId, comando) {
@@ -117,7 +104,6 @@ async function gerarRelatorio(usuarioId, tipo, referencia_data) {
 }
 
 module.exports = {
-  conectarDB,
   adicionarGasto,
   adicionarReceita,
   removerGasto,
