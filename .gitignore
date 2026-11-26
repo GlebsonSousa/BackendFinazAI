@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (nunca versionar credenciais)
+.env
+.env.*
+!.env.example
+
+# Histórico local das conversas (dados de usuários)
+data/
+Cache/cache.json
+cache.json
+
+# Logs e sistema
+*.log
+npm-debug.log*
+.DS_Store
